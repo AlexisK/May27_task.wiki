@@ -15,6 +15,7 @@ db is `window.STORAGE`
 
 
 Desired restore data process:
+
     window.loadState();
     Vehicle.loadState();
     Parking.loadState();
