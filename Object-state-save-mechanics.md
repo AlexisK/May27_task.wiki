@@ -1,4 +1,4 @@
-Desired api:
+State api:
 
 * `Ref.delete()` - "correct" way to delete instance
 * `Ref.addondelete(func)`
@@ -14,7 +14,7 @@ Desired api:
 db is `window.STORAGE`
 
 
-Desired restore data process:
+Restore data process:
 
     window.loadState();
     Vehicle.loadState();
