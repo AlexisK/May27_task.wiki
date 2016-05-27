@@ -6,3 +6,4 @@ Some use cases:
 * `parking.register(new Vehicle([TAG.Truck]));` - registering created vehicle on parking
 * `parking.register(dummy_Disabled.copy());` - another example
 * `fixtureFillScenario([quantity]);` autofill scenario, generates quantity of vehicles, each has 1 tag
+* `parking.yieldState()` log parking state (in console)
