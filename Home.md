@@ -1,3 +1,6 @@
+## migrate()
+Upon testing new versions it is highly recommended to run command `migrate()`
+
 Different vehicle types are made through tag system - I think it fits right here, as so you can freely add parking slots or/and new vehicle types.
 
 TODO:
@@ -12,6 +15,7 @@ TODO:
 * + Styling
 * + simple fixture fill scenario
 * - continuous fixture fill scenario (adds/removes cars from time to time)
+* - auto-migration upon version change
 
 Creating vehicle:
 * `new Vehicle([TAG.Truck]).init()` - creating new Truck (full constructor)
