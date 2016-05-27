@@ -10,6 +10,8 @@ TODO:
 * - Parking dom represintation
 * - Parking/SlotSet/Vehicle autosync represintation(dom)
 * - Styling
+* + simple fixture fill scenario
+* - continuous fixture fill scenario (adds/removes cars from time to time)
 
 Creating vehicle:
 * `new Vehicle([TAG.Truck]).init()` - creating new Truck (full constructor)
