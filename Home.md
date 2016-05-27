@@ -32,5 +32,6 @@ Other:
 * `fixtureContiniousFillScenario({quantity}[, {tag-name-list}])` continious fixture fill scenario - randomly creates/destroys cars with limit of quantity items. Optional parameter is tags list, for random generator - it can be used to alter some tag chances
 
 Example:
+
     fixtureContiniousFillScenario(25, ['Truck','Sedan','Sedan','Disabled','Disabled'])
 
