@@ -23,9 +23,14 @@ Creating vehicle:
 
 Parking:
 * `parking` - global parking object reference
-* `parking.register({vehicle-ref});` - registering vehicle on parking
-* `parking.register(dummy_Disabled.copy());` - another example with new vehicle
+* `parking.register({vehicle-ref})` - registering vehicle on parking
+* `parking.register(dummy_Disabled.copy())` - another example with new vehicle
 * `parking.yieldState()` log parking state (in console)
 
 Other:
-* `fixtureFillScenario({quantity});` auto-fill scenario, generates quantity of vehicles, each has 1 random tag, also places generated vehicles on parking
+* `fixtureFillScenario({quantity})` auto-fill scenario, generates quantity of vehicles, each has 1 random tag, also places generated vehicles on parking
+* `fixtureContiniousFillScenario({quantity}[, {tag-name-list}])` continious fixture fill scenario - randomly creates/destroys cars with limit of quantity items. Optional parameter is tags list, for random generator - it can be used to alter some tag chances
+
+Example:
+    fixtureContiniousFillScenario(25, ['Truck','Sedan','Sedan','Disabled','Disabled'])
+
