@@ -10,11 +10,11 @@ Some use cases:
 
 TODO:
 * - Global config
-- Localization
-- Optimization (models)
-- Optimization (code)
-+ State save mechanics
-+ Delete dependency tracking mechanics
-- Parking dom represintation
-- Parking/SlotSet/Vehicle autosync represintation(dom)
-- Styling
+* - Localization
+* - Optimization (models)
+* - Optimization (code)
+* + State save mechanics
+* + Delete dependency tracking mechanics
+* - Parking dom represintation
+* - Parking/SlotSet/Vehicle autosync represintation(dom)
+* - Styling
