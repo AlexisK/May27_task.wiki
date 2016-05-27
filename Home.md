@@ -5,5 +5,5 @@ Some use cases:
 * `dummy_Sedan.copy()` - get default Sedan Vehicle
 * `parking.register(new Vehicle([TAG.Truck]));` - registering created vehicle on parking
 * `parking.register(dummy_Disabled.copy());` - another example
-* `fixtureFillScenario([quantity]);` autofill scenario, generates quantity of vehicles, each has 1 tag
+* `fixtureFillScenario([quantity]);` autofill scenario, generates quantity of vehicles, each has 1 tag, also places generated vehicles on parking
 * `parking.yieldState()` log parking state (in console)
