@@ -14,7 +14,7 @@ TODO:
 * + Parking/SlotSet/Vehicle autosync represintation(dom)
 * + Styling
 * + simple fixture fill scenario
-* - continuous fixture fill scenario (adds/removes cars from time to time)
+* + continuous fixture fill scenario (adds/removes cars from time to time)
 * - auto-migration upon version change
 
 Creating vehicle:
