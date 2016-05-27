@@ -9,7 +9,7 @@ Some use cases:
 * `parking.yieldState()` log parking state (in console)
 
 TODO:
-- Global config
+* - Global config
 - Localization
 - Optimization (models)
 - Optimization (code)
