@@ -75,6 +75,13 @@ Creates and inits new vehicle instance with same tags set
 
 -
 
+
+    vehicle.delete()
+    
+Actualy delete is BaseModel method, not Vehicle, but with current logic it is major task to delete Vehicle, so method described here.
+
+-
+
 Example:
 
     var vehicle1 = new Vehicle([TAG.Truck]).init();
