@@ -42,9 +42,10 @@ Prints current parking (and it's SlotSets) status into console
 
 Example:
 
-    parking.register(dummy_Disabled.copy())
+    parking.register(dummy_Disabled.copy());
+    parking.yieldState();
 
-Create new Disabled vehicle and register it on parking
+Create new Disabled vehicle and register it on parking, then print state to console.
 
 ## SlotSet
 Collection of slots for vehicles, one SlotSet has many slots, but all of them share same rules on vehicle type possibly being parked. SlotSet should be used in context of it's parking, so no public methods described here.
