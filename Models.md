@@ -19,10 +19,28 @@ Add new SlotSet to parking.
 
     register({vehicle})
 
-Register vehicle on parking. Returns true on success (parking managed to find slot for vehicle and place one there), otherwise returns false
+Register vehicle on parking. Returns true on success (parking managed to find slot for vehicle and placed one there), otherwise returns false
 
 * `{vehicle}` - reference on Vehicle object
 
 -
 
+    clear()
 
+Deletes all vehicles that currently present on parking
+
+Note: method does DELETE parking vehicles, but it does not touch any other vehicles
+
+-
+
+    yieldState()
+
+Prints current parking (and it's SlotSets) status into console
+
+
+
+## SlotSet
+
+## Tag
+
+## Vehicle
