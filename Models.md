@@ -3,6 +3,7 @@ Carries default save/load state and delete+ondelete methods. Used for inheritanc
 
 ## Parking
 Parking object, basically this one is SlotSet objects manager.
+Created parkings can be accessed from global reference `window.PARKING`.
 
 Public methods:
 
@@ -49,10 +50,12 @@ Create new Disabled vehicle and register it on parking
 Collection of slots for vehicles, one SlotSet has many slots, but all of them share same rules on vehicle type possibly being parked. SlotSet should be used in context of it's parking, so no public methods described here.
 
 ## Tag
-Lightweight model, tag representation. Using objects is better than using strings, even if object is just empty hash ( refs against strings )
+Lightweight model, tag representation. Using objects is better than using strings, even if object is just empty hash ( refs against strings ). Created tags can be accessed from global reference `window.TAG`.
 
 ## Vehicle
-Vehicle representation. This one is only model, which does not inits itself upon creation, however it still supports one-line creation style. Each vehicle has it's own unique id, as such vehicles with same tags have different representation
+Vehicle representation. This one is only model, which does not inits itself upon creation, however it still supports one-line creation style.
+Each vehicle has it's own unique id, as such vehicles with same tags have different representation.
+Created vehicles can be accessed from global reference `window.VEHICLE`.
 
 Public methods:
 
@@ -69,3 +72,12 @@ Initialization of vehicle.
     vehicle.copy()
 
 Creates and inits new vehicle instance with same tags set
+
+-
+
+Example:
+
+    var vehicle1 = new Vehicle([TAG.Truck]).init();
+    var vehicle2 = vehicle1.copy();
+
+`vehicle1` and `vehicle2` will use same tag set `[TAG.Truck]`, but will have different ids
