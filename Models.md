@@ -40,6 +40,12 @@ Prints current parking (and it's SlotSets) status into console
 
 -
 
+    parking.getDom()
+
+Get DOM representation of parking (includes SlotSet and Vehicles)
+
+-
+
 Example:
 
     parking.register(dummy_Disabled.copy());
