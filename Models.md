@@ -1,0 +1,14 @@
+## BaseModel
+Carries default save/load state and delete+ondelete methods. Used for inheritance.
+
+## Parking
+Parking object, basically this one is SlotSet objects manager.
+
+Public methods:
+
+    addSlots({name},{quantity},{tagqueue})
+
+* `{name}` - name for SlotSet, SlotSets are being saved in context of parking, linked by `{name}`
+* `{quantity}` - number of positions for SlotSet
+* `{tagqueue}` - queue of tags, only vehicles with these tags are ordered to park on slots, queue also represents priority (left-to-right)
+
