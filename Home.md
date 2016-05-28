@@ -3,8 +3,8 @@ Different vehicle types are made through tag system - I think it fits right here
 TODO:
 * + Global config
 * + Localization
-* - Optimization (models)
-* - Optimization (code)
+* + Optimization of models (i.e caching methods)
+* ∞ Optimization of code
 * + State save mechanics
 * + Delete dependency tracking mechanics
 * + Parking dom represintation
