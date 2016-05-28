@@ -1,8 +1,8 @@
 Different vehicle types are made through tag system - I think it fits right here, as so you can freely add parking slots or/and new vehicle types.
 
 TODO:
-* - Global config
-* - Localization
+* + Global config
+* + Localization
 * - Optimization (models)
 * - Optimization (code)
 * + State save mechanics
