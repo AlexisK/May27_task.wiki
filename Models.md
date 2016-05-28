@@ -7,15 +7,13 @@ Parking object, basically this one is SlotSet objects manager.
 Public methods:
 
 
-
     addSlots({name},{quantity},{tagqueue})
-
-Add new SlotSet to parking.
 
 * `{name}` - name for SlotSet, SlotSets are being saved in context of parking, linked by `{name}`
 * `{quantity}` - number of positions for SlotSet
 * `{tagqueue}` - queue of tags, only vehicles with these tags are ordered to park on slots, queue also represents priority (left-to-right)
 
+Add new SlotSet to parking.
 
 
     register({vehicle})
